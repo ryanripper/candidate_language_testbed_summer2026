@@ -1,6 +1,6 @@
 # candidate_language_testbed_summer2026
 
-[![CI](https://github.com/ryanripper/candidate-language-testbed/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanripper/candidate-language-testbed/actions/workflows/ci.yml)
+[![CI](https://github.com/ryanripper/candidate_language_testbed_summer2026/actions/workflows/ci.yml/badge.svg)](https://github.com/ryanripper/candidate_language_testbed_summer2026/actions/workflows/ci.yml)
 
 **How well do text-based instruments recover a politician's ideological position — and how would you know?**
 

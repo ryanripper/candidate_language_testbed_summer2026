@@ -52,6 +52,7 @@ gated on the pre-registered r ≥ 0.90 bar.
 | `06_unseal_validate.py` | B | **single unseal** (name fixed by preregistration §7 — hence the 04–05 gap): Stage B table, miss anatomy, decision gate, Stage C pack |
 | `07_behavior_prediction.py` | C | C1 softmax choice model, C2 topic shares, C3 framing (reads `unsealed_pack.parquet`, not truth) |
 | `08_figures.py` | — | figures 1–5 |
+| `09_within_party.py` | — | EXPLORATORY (post-unseal, not pre-registered): within-party r for each instrument → `outputs/within_party_r.csv` |
 
 ## Key outputs (outputs/)
 
